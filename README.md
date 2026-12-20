@@ -61,7 +61,7 @@ base.
      Draft until the kernel compute gate clears and a conv completes end-to-end
      on hardware.
 
-The most current status and next steps live in **[`PLAN.md`](PLAN.md)**, the dated status files in `docs/` (latest: [2026-12-17 — RFC v8 sent, first reviews in](docs/status-2026-12-17.md)), and the
+The most current status and next steps live in **[`PLAN.md`](PLAN.md)**, the dated status files in `docs/` (latest: [2026-12-20 — RFC v9 sent](docs/status-2026-12-20.md), prev: [2026-12-17 — v8 sent, first reviews in](docs/status-2026-12-17.md)), and the
 **[`memory/`](memory/)** knowledge base (start at `memory/MEMORY.md`).
 
 ## What's the actual bug? (latest finding)
